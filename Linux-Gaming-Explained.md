@@ -1,26 +1,25 @@
 Ok, so I decided to write this because a lot of newbies struggle with Linux Gaming (I did too) so here's a post explaining everything in brief.
 
 # Linux
-It's a kernel (the core of an OS), not an OS but these days people like to call Linux based operating-systems as Linux too.
+Linux is the name of the kernel (the core of the OS) used in Linux-based operating systems/distributions.
 
-# WINE
-WINE stands for __Wine Is Not an Emulator__. WINE converts the system calls made by Windows apps into Linux system calls. This enables us to run windows programs on Linux based Operating Systems.
+# Wine
+Wine is a compatibility layer which converts the system calls made by Windows apps into Linux system calls. This enables us to run Windows programs on Linux-based operating systems.
 
-# WINE Prefix
-It's just a folder that contains WINE data and your installed Windows programs. It's usually found in your home directory and is hidden with the name `.wine`. That folder will contain a folder named `drive_c` that acts like a `C:\` drive. WINE lets you create as many prefixes as possible. Each prefix can have its own set of installed programs, dependencies and configuration. I personally just stick to the default prefix, it doesn't require any configuration and makes everything run smoothly.
+# Wine Prefix
+A folder that contains Wine data and your installed Windows programs. Unless specified otherwise, it's usually found in your home directory and is hidden with the name `.wine`. That folder will contain a folder named `drive_c` that acts like a `C:\` drive. Wine lets you create and use as many prefixes as possible. Each prefix can have its own set of installed programs, dependencies and configuration. I personally just stick to the default prefix, it doesn't require any configuration and makes everything run smoothly.
 
-# WINE Mono
-WINE can convert Windows functions to Linux functions but sometimes, it's not possible. Windows uses something called a .NET Framework for applications, so WINE has created something like a .NET Framework of their own called WINE Mono. It's used to run Windows apps made with .NET Framework.
+# Wine Mono
+Mono is a free and open-source implementation of the .NET Framework. Wine uses Mono to run Windows apps made with .NET Framework, as it cannot translate their instructions natively.
 
-# WINE Gecko
-It's WINE's version of internet explorer. It is used for programs that display an HTML page.
+# Wine Gecko
+Wine's version of Internet Explorer. Mostly used for programs that display an HTML page.
 
 # Winetricks
-It's like a manager for WINE Prefixes (WINE folders). It lets you install things like DirectX, Visual C++ and more. It also lets you launch WINE settings and uninstall apps installed through WINE. Very handy utility.
+A manager for Wine Prefixes (Wine folders). Allows you to install applications and libraries such as DirectX, Visual C++ and more. Can also launch Wine settings and uninstall apps in the prefix. Very handy utility.
 
 # Lutris
-It's a game manager that uses several technologies to run games. Lutris is not just made for Windows games but also emulation.
-Lutris can help you run Windows games with different versions of WINE and you can easily switch between WINE versions for each game.
+Primarily a game manager that uses several technologies to run games. Lutris is not just used for Windows games but also for emulation and native Linux games. Lutris can help you run Windows games with different versions of Wine and you can easily switch between Wine versions for each game.
 
 # Proton
 Proton is a version of WINE made by Valve (the creators of Steam). Proton comes with several gaming related patches.
