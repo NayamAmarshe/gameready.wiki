@@ -4,7 +4,7 @@ Ok, so I decided to write this because a lot of newbies struggle with Linux Gami
 Linux is actually not an Operating System. It's a kernel (the core of an OS). Most people these days like to call operating systems based on the Linux kernel as just 'Linux'.
 
 # WINE
-WINE stands for __Wine Is Not an Emulator__. WINE converts the system calls made by Windows programs into Linux system calls. This enables us to run Windows programs on Linux-based operating systems.
+WINE started out as an acronym for __Wine Is Not an Emulator__. WINE converts the system calls made by Windows programs into Linux system calls. This enables us to run Windows programs on Linux-based operating systems.
 
 # WINE Prefix
 It's just a folder that contains WINE data and your installed Windows programs. It's usually found in your home directory and is hidden with the name `.wine`. That folder will contain a folder named `drive_c` that acts like a `C:\` drive. WINE lets you create multiple prefixes. Each prefix can have its own set of installed programs, dependencies and configuration. I personally just stick to the default prefix, it doesn't require any configuration and all my apps and games can be kept inside a single folder.
