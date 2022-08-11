@@ -43,7 +43,7 @@ It's a tool that can increase your system performance while playing games. You c
 
 # DXVK
 Windows uses a utility called DirectX. DirectX is like a tool game developers use to make Windows games but DirectX is a Windows exclusive.  There's something called Vulkan which is supported by most modern graphics cards and it's an alternative to DirectX. The good thing about Vulkan is that it's free and open source and works on Linux. That's why we use something called DXVK on Linux, It lets us convert DirectX 9, 10 or 11 functions into Vulkan functions that are supported by Linux in realtime. Since it's realtime, sometimes your games may lag due to shader compilation being done by Vulkan. 
-So, if WINE converts Windows system calls to Linux, DXVK.comverts DirectX calls to Vulkan. DXVK is installed by default on Lutris, always use the latest version of it.
+So, if WINE converts Windows system calls to Linux, DXVK converts DirectX calls to Vulkan. DXVK is installed by default on Lutris, always use the latest version of it.
 
 # VKD3D
 It's just like DXVK but for DirectX 12 games and apps.
